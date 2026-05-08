@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+server.log
+
+# macOS
+.DS_Store
+
+# LangChain 相关（可能包含缓存）
+*.cache/
